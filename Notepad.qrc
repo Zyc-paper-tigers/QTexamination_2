@@ -30,5 +30,7 @@
         <file>../materal-design-icons/vital_signs_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
         <file>../materal-design-icons/select_all_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
         <file>../materal-design-icons/view_array_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/info_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/book_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
     </qresource>
 </RCC>
