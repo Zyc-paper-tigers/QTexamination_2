@@ -1,0 +1,34 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../materal-design-icons/add_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/add_circle_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/arrow_back_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/cancel_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/chevron_right_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/close_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/delete_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/home_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/menu_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/new_window_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/reply_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/search_21dp_1F1F1F_FILL0_wght400_GRAD0_opsz20.png</file>
+        <file>../materal-design-icons/settings_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/star_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/save_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/save_as_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/file_open_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/undo_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/content_cut_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/content_copy_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/content_paste_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/find_in_page_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/published_with_changes_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/font_download_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/redo_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/wrap_text_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/toolbar_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/vital_signs_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/select_all_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file>../materal-design-icons/view_array_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+    </qresource>
+</RCC>
