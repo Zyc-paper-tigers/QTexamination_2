@@ -84,5 +84,8 @@ private:
     bool textChanged;
 
     bool userEditConfirmed();
+
+    QColor currentFontColor;
+    QColor currentBgColor;
 };
 #endif // MAINWINDOW_H

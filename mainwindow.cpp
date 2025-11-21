@@ -52,6 +52,9 @@ MainWindow::MainWindow(QWidget *parent)
     // on_actionViewArray_triggered(false);
 
     connect(ui->actionViewArray, SIGNAL(triggered(bool)), ui->textEdit, SLOT(hideLineNumberArea(bool)));
+
+    currentFontColor = Qt::black;
+    currentBgColor = Qt::white;
 }
 
 MainWindow::~MainWindow()
@@ -266,12 +269,17 @@ void MainWindow::on_textEdit_undoAvailable(bool b)
 
 void MainWindow::on_actionFontColor_triggered()
 {
-    QColor color = QColorDialog::getColor(Qt::black,this,"选择颜色");
+    QColor color = QColorDialog::getColor(currentFontColor, this, "选择字体颜色");
     if(color.isValid()){
-        ui->textEdit->setStyleSheet(QString("QPlainTextEdit {color : %1}").arg(color.name()));
+        currentFontColor = color;
+        // 同时设置字体颜色和背景颜色
+        ui->textEdit->setStyleSheet(
+            QString("QPlainTextEdit {color : %1; background-color : %2}")
+                .arg(currentFontColor.name())
+                .arg(currentBgColor.name())
+            );
     }
 }
-
 
 void MainWindow::on_actionFontBackgroundColor_triggered()
 {
@@ -289,9 +297,15 @@ void MainWindow::on_actionFontBackgroundColor_triggered()
 
 void MainWindow::on_actionBackgroundColor_triggered()
 {
-    QColor color = QColorDialog::getColor(Qt::black,this,"选择颜色");
+    QColor color = QColorDialog::getColor(currentBgColor, this, "选择背景颜色");
     if(color.isValid()){
-        ui->textEdit->setStyleSheet(QString("QPlainTextEdit {background-color : %1}").arg(color.name()));
+        currentBgColor = color;
+        // 同时设置字体颜色和背景颜色
+        ui->textEdit->setStyleSheet(
+            QString("QPlainTextEdit {color : %1; background-color : %2}")
+                .arg(currentFontColor.name())
+                .arg(currentBgColor.name())
+            );
     }
 }
 
