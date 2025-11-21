@@ -31,7 +31,7 @@
      <number>1</number>
     </property>
     <item>
-     <widget class="QPlainTextEdit" name="textEdit"/>
+     <widget class="CodeEditor" name="textEdit"/>
     </item>
    </layout>
   </widget>
@@ -41,7 +41,7 @@
      <x>0</x>
      <y>0</y>
      <width>800</width>
-     <height>25</height>
+     <height>21</height>
     </rect>
    </property>
    <widget class="QMenu" name="menu">
@@ -77,6 +77,9 @@
     <addaction name="actionWrap"/>
     <addaction name="actionViewArray"/>
     <addaction name="actionFont"/>
+    <addaction name="actionFontColor"/>
+    <addaction name="actionFontBackgroundColor"/>
+    <addaction name="actionBackgroundColor"/>
    </widget>
    <widget class="QMenu" name="menu_V">
     <property name="title">
@@ -358,6 +361,9 @@
    </property>
   </action>
   <action name="actionWrap">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="Notepad.qrc">
      <normaloff>:/materal-design-icons/wrap_text_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</normaloff>:/materal-design-icons/wrap_text_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</iconset>
@@ -373,6 +379,9 @@
    </property>
   </action>
   <action name="actionToolbar">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="Notepad.qrc">
      <normaloff>:/materal-design-icons/toolbar_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</normaloff>:/materal-design-icons/toolbar_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</iconset>
@@ -388,6 +397,9 @@
    </property>
   </action>
   <action name="actionTusbar">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="Notepad.qrc">
      <normaloff>:/materal-design-icons/vital_signs_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</normaloff>:/materal-design-icons/vital_signs_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</iconset>
@@ -421,6 +433,9 @@
    </property>
   </action>
   <action name="actionViewArray">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="Notepad.qrc">
      <normaloff>:/materal-design-icons/view_array_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</normaloff>:/materal-design-icons/view_array_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</iconset>
@@ -453,7 +468,47 @@
     <enum>QAction::MenuRole::NoRole</enum>
    </property>
   </action>
+  <action name="actionFontColor">
+   <property name="text">
+    <string>字体颜色</string>
+   </property>
+   <property name="toolTip">
+    <string>字体颜色</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionFontBackgroundColor">
+   <property name="text">
+    <string>字体背景颜色</string>
+   </property>
+   <property name="toolTip">
+    <string>字体背景颜色</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionBackgroundColor">
+   <property name="text">
+    <string>编辑器背景颜色</string>
+   </property>
+   <property name="toolTip">
+    <string>编辑器背景颜色</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
  </widget>
+ <customwidgets>
+  <customwidget>
+   <class>CodeEditor</class>
+   <extends>QPlainTextEdit</extends>
+   <header location="global">codeeditor.h</header>
+  </customwidget>
+ </customwidgets>
  <resources>
   <include location="Notepad.qrc"/>
  </resources>

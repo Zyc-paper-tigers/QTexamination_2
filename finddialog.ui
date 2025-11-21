@@ -26,7 +26,7 @@
         </widget>
        </item>
        <item>
-        <widget class="QLineEdit" name="Find_lineEdit"/>
+        <widget class="QLineEdit" name="searchEdit"/>
        </item>
       </layout>
      </item>
