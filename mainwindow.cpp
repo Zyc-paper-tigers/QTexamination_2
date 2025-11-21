@@ -275,7 +275,15 @@ void MainWindow::on_actionFontColor_triggered()
 
 void MainWindow::on_actionFontBackgroundColor_triggered()
 {
+    QColor color = QColorDialog::getColor(Qt::white, this, "选择字体背景颜色");
 
+    if (color.isValid() && ui->textEdit) {
+        QTextCursor cursor = ui->textEdit->textCursor();
+        QTextCharFormat format = cursor.charFormat();
+        format.setBackground(color);
+        cursor.setCharFormat(format);
+        ui->textEdit->setTextCursor(cursor);
+    }
 }
 
 
@@ -283,7 +291,7 @@ void MainWindow::on_actionBackgroundColor_triggered()
 {
     QColor color = QColorDialog::getColor(Qt::black,this,"选择颜色");
     if(color.isValid()){
-        ui->textEdit->setStyleSheet(QString("QPlainTextEdit {backgroung-color : %1}").arg(color.name()));
+        ui->textEdit->setStyleSheet(QString("QPlainTextEdit {background-color : %1}").arg(color.name()));
     }
 }
 
